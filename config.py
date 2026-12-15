@@ -10,7 +10,7 @@ from logging.handlers import RotatingFileHandler
 
 
 #Bot token @Botfather
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "6621046091:AAFU4-CwKXsKJrmsyf1iAnw5dprL9rHWb3U")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8843460805:AAECymk9i2WpxJdzWhswfDFM8Dj7F74RvAE")
 
 #Your API ID from my.telegram.org
 APP_ID = int(os.environ.get("APP_ID", "6216349"))
